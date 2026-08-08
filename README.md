@@ -1,5 +1,7 @@
 # codegraph-agent
 
+[![ci](https://github.com/HP161103/codegraph-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/HP161103/codegraph-agent/actions)
+
 A small, complete code-intelligence system: a code graph, hybrid retrieval, a
 governance gateway, an MCP server, a tool-calling agent, and an evaluation
 harness that scores all of it.
