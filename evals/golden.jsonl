@@ -1,0 +1,18 @@
+# Golden set for the cga package itself. Ground truth is the file that
+# contains the answer. Line ranges are advisory; requiring exact lines makes
+# the metric brittle against any edit.
+{"id": "s01", "query": "what calls `shannon_entropy`", "intent": "structural", "relevant": ["gateway.py"], "expected_tools": ["find_callers"], "must_be_deterministic": true, "notes": "enumerable; traversal must be exhaustive"}
+{"id": "s02", "query": "who calls `tokenize`", "intent": "structural", "relevant": ["retrieval.py"], "expected_tools": ["find_callers"], "must_be_deterministic": true}
+{"id": "s03", "query": "what calls `recall_at_k`", "intent": "structural", "relevant": ["evaluate.py"], "expected_tools": ["find_callers"], "must_be_deterministic": true}
+{"id": "s04", "query": "which functions call `scan_tool_output`", "intent": "structural", "relevant": ["agent.py"], "expected_tools": ["find_callers"], "must_be_deterministic": true}
+{"id": "l01", "query": "where is the BM25 implementation", "intent": "locational", "relevant": ["retrieval.py"], "expected_tools": ["search_code"]}
+{"id": "l02", "query": "find the reciprocal rank fusion function", "intent": "locational", "relevant": ["retrieval.py"], "expected_tools": ["search_code"]}
+{"id": "l03", "query": "where is the audit record defined", "intent": "locational", "relevant": ["gateway.py"], "expected_tools": ["search_code"]}
+{"id": "c01", "query": "how does secret redaction work", "intent": "conceptual", "relevant": ["gateway.py"], "expected_tools": ["search_code"]}
+{"id": "c02", "query": "how are model calls routed by contract", "intent": "conceptual", "relevant": ["gateway.py"], "expected_tools": ["search_code"]}
+{"id": "c03", "query": "how is the agent step budget enforced", "intent": "conceptual", "relevant": ["agent.py"], "expected_tools": ["search_code"]}
+{"id": "c04", "query": "how is prompt injection detected in tool output", "intent": "conceptual", "relevant": ["agent.py"], "expected_tools": ["search_code"]}
+{"id": "c05", "query": "how is trajectory quality scored", "intent": "conceptual", "relevant": ["evaluate.py"], "expected_tools": ["search_code"]}
+{"id": "c06", "query": "how does the code graph store call edges", "intent": "conceptual", "relevant": ["graph.py"], "expected_tools": ["search_code"]}
+{"id": "c07", "query": "how is permission scope applied to queries", "intent": "conceptual", "relevant": ["graph.py"], "expected_tools": ["search_code"]}
+{"id": "c08", "query": "how are tools exposed over MCP", "intent": "conceptual", "relevant": ["mcp_server.py"], "expected_tools": ["search_code"]}

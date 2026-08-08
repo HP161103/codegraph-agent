@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codegraph-agent"
+version = "0.1.0"
+description = "Code graph, hybrid retrieval, governance gateway, MCP server and a benchmarked tool-calling agent. Stdlib-only core."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["mcp", "agents", "rag", "code-intelligence", "evaluation", "llmops"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Software Development :: Libraries",
+]
+dependencies = []
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40"]
+
+[project.scripts]
+cga = "cga.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cga*"]
